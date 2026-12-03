@@ -1,5 +1,11 @@
 # alfredbez/mago-phpunit
 
+> [!WARNING]
+> **This repository is archived and this package is abandoned on Packagist.** Development moved to [`FriendsOfMago/mago-phpunit`](https://github.com/FriendsOfMago/mago-phpunit).
+> Migrate with `composer remove --dev alfredbez/mago-phpunit && composer require --dev friendsofmago/mago-phpunit`.
+> Update `mago.toml` to point your worker command to `vendor/friendsofmago/mago-phpunit/resources/worker.php`.
+> Update any `@mago-ignore` or `mago.toml` code prefixes from `alfredbez/phpunit/*` to `phpunit/*`.
+
 [![tests](https://github.com/alfredbez/mago-phpunit/actions/workflows/ci.yml/badge.svg)](https://github.com/alfredbez/mago-phpunit/actions/workflows/ci.yml)
 [![Packagist version](https://img.shields.io/packagist/v/alfredbez/mago-phpunit.svg)](https://packagist.org/packages/alfredbez/mago-phpunit)
 [![Downloads](https://img.shields.io/packagist/dt/alfredbez/mago-phpunit.svg)](https://packagist.org/packages/alfredbez/mago-phpunit)
